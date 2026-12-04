@@ -3,7 +3,7 @@ title: "On Entrainment in Semi-Spontaneous Multilingual Parliamentary Speech"
 collection: publications
 category: conferences
 permalink: /publications/entrainment-hansard
-excerpt: 'This paper studies how entrainment occurs between prepared monologues and spontaneous questions across monolingual and cross-lingual parliamentary exchanges.'
+excerpt: 'This paper examines how entrainment occurs between prepared monologues and spontaneous questions across monolingual and cross-lingual parliamentary exchanges.'
 date: 2026-09-27
 venue: 'Interspeech'
 paperurl: 'https://www.isca-archive.org/interspeech_2026/ries26_interspeech.pdf'
