@@ -1,5 +1,5 @@
 ---
-title: "The Sound of Code-Switching: Prosodic Profiles of Spontaneous Spanish-English Speech"
+title: "A Cross-lingual Comparison of Human and Classification Model Entrainment Behavior in Code-switched Speech Settings"
 collection: publications
 category: conferences
 permalink: /publications/dummylink
