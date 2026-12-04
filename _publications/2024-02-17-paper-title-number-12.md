@@ -3,7 +3,7 @@ title: "A Cross-lingual Comparison of Human and Classification Model Entrainment
 collection: publications
 category: conferences
 permalink: /publications/entrainment-human-models
-excerpt: "This paper compares human entrainment across multiple code-switched contexts and evaluates models' ability to detect this interactive linguistic behavior in multilingual settings."
+excerpt: "This paper compares human entrainment across multiple code-switched contexts and evaluates models' ability to detect this interactive linguistic behavior in a human-like way."
 date: 2026-10-24
 venue: 'EMNLP Findings'
 paperurl: 'https://aclanthology.org/2026.findings-emnlp.798.pdf'
