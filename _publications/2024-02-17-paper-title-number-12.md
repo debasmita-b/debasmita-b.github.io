@@ -3,7 +3,7 @@ title: "A Cross-lingual Comparison of Human and Classification Model Entrainment
 collection: publications
 category: conferences
 permalink: /publications/entrainment-human-models
-excerpt: ''
+excerpt: 'testing excerpt'
 date: 2026-09-27
 venue: 'Interspeech'
 paperurl: 'https://www.isca-archive.org/interspeech_2026/bhattacharya26_interspeech.pdf'
