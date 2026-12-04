@@ -4,8 +4,8 @@ collection: publications
 category: conferences
 permalink: /publications/entrainment-human-models
 excerpt: "This paper compares human entrainment across multiple code-switched contexts and evaluates models' ability to detect this interactive linguistic behavior in multilingual settings."
-date: 2026-09-27
-venue: 'Interspeech'
+date: 2026-10-24
+venue: 'EMNLP Findings'
 paperurl: 'https://www.isca-archive.org/interspeech_2026/bhattacharya26_interspeech.pdf'
 citation: 'Bhattacharya, D., Marchini, M., Hirschberg, J. (2026) The Sound of Code-Switching: Prosodic Profiles of Spontaneous Spanish-English Speech. Proc. Interspeech 2026, 2968-2972, doi: 10.21437/Interspeech.2026-249'
 ---
