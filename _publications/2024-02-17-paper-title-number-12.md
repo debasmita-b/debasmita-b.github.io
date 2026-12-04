@@ -2,7 +2,7 @@
 title: "A Cross-lingual Comparison of Human and Classification Model Entrainment Behavior in Code-switched Speech Settings"
 collection: publications
 category: conferences
-permalink: /publications/dummylink
+permalink: /publications/entrainment-human-models
 excerpt: 'This paper shows how and proposes why the prosody of code-switched Spanish-English differs from monolingual speech in either language.'
 date: 2026-09-27
 venue: 'Interspeech'
