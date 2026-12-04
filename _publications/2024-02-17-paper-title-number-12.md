@@ -1,13 +1,15 @@
 ---
-title: "The Sound of Code-Switching: Prosodic Profiles of Spontaneous Spanish-English Speech"
+title: "A Cross-lingual Comparison of Human and Classification Model Entrainment Behavior in Code-switched Speech Settings"
 collection: publications
 category: conferences
-permalink: /publications/prosody-es-en
-excerpt: 'This paper shows how and proposes why the prosody of code-switched Spanish-English differs from monolingual speech in either language.'
-date: 2026-09-27
-venue: 'Interspeech'
-paperurl: 'https://www.isca-archive.org/interspeech_2026/bhattacharya26_interspeech.pdf'
-citation: 'Bhattacharya, D., Marchini, M., Hirschberg, J. (2026) The Sound of Code-Switching: Prosodic Profiles of Spontaneous Spanish-English Speech. Proc. Interspeech 2026, 2968-2972, doi: 10.21437/Interspeech.2026-249'
+permalink: /publications/crosslingualentrainment
+excerpt: 'This paper compares human entrainment across multiple code-switched language pairs and evaluates models' ability to detect this interactive linguistic behavior in multilingual settings.'
+date: 2026-10-04
+venue: 'EMNLP Findings'
+paperurl: 'https://aclanthology.org/2026.findings-emnlp.798.pdf'
+citation: 'Debasmita Bhattacharya, Siying Ding, Alayna Nguyen, and Julia Hirschberg. 2026. A Cross-lingual Comparison of Human and Classification Model Entrainment Behavior in Code-switched Speech Settings. In Findings of the Association for Computational Linguistics: EMNLP 2026, pages 16906–16936, Budapest, Hungary. Association for Computational Linguistics.'
 ---
 
-Code-switching (CSW) has been studied via many linguistic frameworks, but little is known about the prosody of such multilingual speech. We ask: Is CSW prosodically different from monolingual productions in spontaneous conversation, and how are variations influenced by speaker proficiency and the multilingual properties of such speech? To answer these, we examine a large-scale Spanish-English corpus over a host of language-independent prosodic features, finding that CSW prosody differs meaningfully from monolingual prosody in both English and Spanish, with greater influence on this variation coming from speaker-specific factors. Our work is the first to apply such a language-generalizable, macro-level, and model-diagnostic approach to studying spontaneous CSW prosody, and provides novel insights into multilinguality that have potential implications for the synthesis of naturalistic code-switched speech.
+Conversational entrainment is well-studied in monolingual and written contexts, but remains underexplored in spoken code-switching (CSW). We present a cross-lingual analysis of entrainment in Mandarin-English, Hindi-English, and Spanish-English dialogue, replicating and extending an established Spanish-English framework (Bhattacharya et al., 2024) to two new language pairs, and show that, while lexical entrainment generalizes across language pairs, entrainment over acoustic-prosodic and CSW style aspects exhibits context-specific variation. We build on these findings by asking whether classification models capture these human behavioral patterns. Using feature importance and ablation analyses, we find that classical and Transformer-based classifiers detect entrainment reasonably well but consistently prioritize features other than those most salient to human entraining behavior. Our approach introduces a human-grounded framework for evaluating model decision-making in multilingual stylistic contexts, and suggests challenges for developing conversational agents capable of producing naturalistic code-switched speech.
+
+
